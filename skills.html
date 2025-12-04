@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Harini</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .skill-card {
+      background: #151515;
+      padding: 20px;
+      border-radius: 15px;
+      border: 1px solid #252525;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .skill-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+      border-color: #ff4b8f;
+    }
+    .skill-card ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <h2>Hemalatha</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html" class="active">Skills</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <h1>My Skills</h1>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>Programming: C, C++, Python, JavaScript</li>
+        <li>Web Development: HTML, CSS, React</li>
+        <li>Backend: Node.js</li>
+        <li>Databases: MySQL, MongoDB, Firebase</li>
+        <li>Cloud: Basics of AWS, Azure</li>
+        <li>Machine Learning: Basic ML Models</li>
+        <li>Tools: Git, GitHub, Android Studio</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <h2>Other Skills</h2>
+      <ul>
+        <li>Communication</li>
+        <li>Teamwork</li>
+        <li>Project Planning</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<footer>© 2025 Hemalatha • Portfolio</footer>
+<script src="script.js"></script>
+</body>
+</html>

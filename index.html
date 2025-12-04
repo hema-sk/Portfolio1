@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemalatha | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {opacity:0; transition: opacity 0.6s ease-in-out;}
+    body.fade-in {opacity:1;}
+    .resume-download {margin-top:3rem; text-align:center;}
+    .resume-download a {padding:12px 28px; border-radius:10px; background: linear-gradient(135deg,#b57dff,#ff4fd8); color:white; font-weight:600; transition: transform 0.3s ease, box-shadow 0.3s ease; display:inline-block;}
+    .resume-download a:hover {transform:scale(1.05); box-shadow:0 8px 20px rgba(0,0,0,0.25);}
+    nav ul li a {transition: color 0.3s ease, transform 0.2s ease;}
+    nav ul li a:hover {color:#ff4b8f; transform: scale(1.05);}
+  </style>
+</head>
+<body>
+
+<nav>
+  <h2>Hemalatha</h2>
+  <ul>
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container hero">
+  <h1>Hello, I'm <span>Hemalatha</span> 👋</h1>
+  <p>A passionate problem-solver who loves turning challenges into opportunities. I focus on creating solutions that are impactful, thoughtful, and designed to make a difference.</p>
+</div>
+
+<section class="resume-download">
+  <a href="resume.pdf" download>Download Resume</a>
+</section>
+
+<footer>© 2025 Hemalatha • Portfolio</footer>
+
+<script>
+// Fade in on page load
+window.addEventListener('DOMContentLoaded',()=>{
+  document.body.classList.add('fade-in');
+});
+
+// Smooth page transition on nav link click
+document.querySelectorAll('nav ul li a').forEach(link=>{
+  link.addEventListener('click', e=>{
+    e.preventDefault();
+    const href = link.getAttribute('href');
+    document.body.classList.remove('fade-in');
+    document.body.style.opacity = 0;
+    setTimeout(()=>{ window.location.href = href; }, 400);
+  });
+});
+</script>
+</body>
+</html>
